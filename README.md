@@ -25,7 +25,7 @@
 > **仓库说明**：本仓库为 **PaperBrew 纸萃** 官方公开发布与反馈仓库（仅托管二进制安装包、更新日志与社区 Issues，软件本体为闭源商业软件，源码不公开）。如果这款工具帮到了你的日常科研，欢迎右上角点一个 **Star** 支持！
 
 <div align="center">
-  <img src="https://paperbrew.net/assets/hero-today.png" alt="PaperBrew 纸萃主界面预览" width="90%" />
+  <img src="./cover-og-1200x630.png" alt="PaperBrew 纸萃主界面预览" width="90%" />
 </div>
 
 ---
