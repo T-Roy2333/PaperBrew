@@ -94,6 +94,7 @@
 - **邮件支持**：[support@paperbrew.net](mailto:support@paperbrew.net)（反馈 Bug 请附系统版本与截图）
 - **问题与许愿**：直接在本仓库提交 [GitHub Issue](https://github.com/T-Roy2333/PaperBrew/issues)
 - **更新日志**：查看 [CHANGELOG.md](./CHANGELOG.md)
+- - 爱发电官方支持主页：[https://ifdian.net/a/paperbrew](https://ifdian.net/a/paperbrew)
 
 ---
 
